@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What is your return policy?",
+        "answer": "You can return products within 30 days."
+    },
+    {
+        "question": "How can I track my order?",
+        "answer": "You can track your order using the tracking link sent to your email."
+    },
+    {
+        "question": "Do you offer cash on delivery?",
+        "answer": "Yes, cash on delivery is available in selected locations."
+    },
+    {
+        "question": "How do I contact customer support?",
+        "answer": "You can contact support at support@example.com."
+    },
+    {
+        "question": "What payment methods are accepted?",
+        "answer": "We accept UPI, credit cards, debit cards, and net banking."
+    }
+]
